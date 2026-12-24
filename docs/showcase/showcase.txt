@@ -1,0 +1,3 @@
+PublicNode synthetic sample
+Asset      >$1m   >$10m    Largest USD
+ETH           2       1       20000000
